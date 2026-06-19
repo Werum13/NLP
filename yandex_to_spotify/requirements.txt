@@ -1,0 +1,5 @@
+yandex-music==3.0.0
+spotipy==2.26.0
+python-dotenv==1.0.1
+tqdm==4.67.0
+rapidfuzz==3.9.0
